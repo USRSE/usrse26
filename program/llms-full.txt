@@ -628,6 +628,7 @@ Abstract:
 - Format: Talk
 - Presenters: Chris Pond, Rob Kooper, Marcos Frenkel and Chris Stephens
 - Abstract page: https://us-rse.org/usrse26/program/talks/#back-to-basics-design-first-development-in-the-age-of-ai-coding-assistants
+- DOI: https://doi.org/10.5281/zenodo.22803790
 
 Abstract:
 

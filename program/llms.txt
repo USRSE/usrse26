@@ -281,6 +281,7 @@ Human-readable program page: https://us-rse.org/usrse26/program/
   - "Back to Basics: Design-First Development in the Age of AI Coding Assistants" (Talk)
     Presenters: Chris Pond, Rob Kooper, Marcos Frenkel and Chris Stephens
     https://us-rse.org/usrse26/program/talks/#back-to-basics-design-first-development-in-the-age-of-ai-coding-assistants
+    DOI: https://doi.org/10.5281/zenodo.22803790
   - "Encore: Scientific Open-Source Software Is Less Likely to Become Abandoned Than One Might Think - Lessons from Curating a Catalog of Maintained Scientific Software" (Talk)
     Presenters: Addi Malviya Thakur, Reed Milewicz, Mahmoud Jahanshahi, Lavínia Paganini, Bogdan Vasilescu and Audris Mockus
     https://us-rse.org/usrse26/program/talks/#encore-scientific-open-source-software-is-less-likely-to-become-abandoned-than-one-might-think-lessons-from-curating-a-catalog-of-maintained-scientific-software
