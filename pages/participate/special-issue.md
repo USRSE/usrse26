@@ -41,14 +41,14 @@ You may contact them at <a href="mailto:usrse26-publications@us-rse.org">usrse26
 ## Important dates
 Dates will be announced soon once final coordination with the journal is completed.
 
-* Submission deadline: TBA
-* Authors receive first review: TBA
-* Revised manuscripts are due: TBA
-* Authors receive final notifications: TBA 
+* Submission deadline: February 26th, 2027
+* Authors receive first review: March 12, 2027
+* Revised manuscripts are due: March 26, 2027
+* Authors receive final notifications: April 9, 2027
 
 ## Requirements
 
-* Only accepted talks and papers to USRSE'26 are invited to submit to the special issue.
+* Only accepted talks and papers to USRSE'26 are invited to submit to the special issue. If you have a strong paper idea, have not submitted a short paper or talk to US-RSE, but participated in the US-RSE conference, please contact the guest editors to pitch a substantially new journal article.
 * Accepted work **must** be extended with at least **40%** new content.
   * In the case of conference talks which submitted solely an abstract you must write a full paper if submitting to the special issue. *We highly suggest discussing your work with the Special Issue Editors before undertaking any work.*
   * We are unable to publish computational notebooks in the special issue. Authors may choose to write a full paper about their work based on their notebook. *We highly suggest discussing your work with the Special Issue Editors before undertaking any work.*
