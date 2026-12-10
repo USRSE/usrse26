@@ -41,14 +41,14 @@ You may contact them at <a href="mailto:usrse26-publications@us-rse.org">usrse26
 ## Important dates
 Dates will be announced soon once final coordination with the journal is completed.
 
-* Submission deadline: TBA
-* Authors receive first review: TBA
-* Revised manuscripts are due: TBA
-* Authors receive final notifications: TBA 
+* Submission deadline: February 26th, 2027
+* Authors receive first review: March 12, 2027
+* Revised manuscripts are due: March 26, 2027
+* Authors receive final notifications: April 9, 2027
 
 ## Requirements
 
-* Only accepted talks and papers to USRSE'26 are invited to submit to the special issue.
+* Only accepted talks and papers to USRSE'26 are invited to submit to the special issue. If you have a strong paper idea, have not submitted a short paper or talk to US-RSE, but participated in the US-RSE conference, please contact the guest editors to pitch a substantially new journal article.
 * Accepted work **must** be extended with at least **40%** new content.
   * In the case of conference talks which submitted solely an abstract you must write a full paper if submitting to the special issue. *We highly suggest discussing your work with the Special Issue Editors before undertaking any work.*
   * We are unable to publish computational notebooks in the special issue. Authors may choose to write a full paper about their work based on their notebook. *We highly suggest discussing your work with the Special Issue Editors before undertaking any work.*
@@ -57,7 +57,9 @@ Dates will be announced soon once final coordination with the journal is complet
 
 ## Submission details
 
-Please follow the [submission guidelines](https://www.sciencedirect.com/journal/future-generation-computer-systems/publish/guide-for-authors) of the journal Future Generation Computer Systems carefully. The templates are available [here](https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions).
+* Please follow the [submission guidelines](https://www.sciencedirect.com/journal/future-generation-computer-systems/publish/guide-for-authors) of the journal Future Generation Computer Systems carefully. 
+* The templates are available [here](https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions).
+* Please submit your article to the *RSEAI* special issue. If it is submitted elsewhere, we will not be able to serve as its editors, and the previously published short paper may be flagged as a duplicate submission, leading to rejection.
 
 ## Previous special issues
 
