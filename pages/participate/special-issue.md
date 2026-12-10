@@ -57,7 +57,9 @@ Dates will be announced soon once final coordination with the journal is complet
 
 ## Submission details
 
-Please follow the [submission guidelines](https://www.sciencedirect.com/journal/future-generation-computer-systems/publish/guide-for-authors) of the journal Future Generation Computer Systems carefully. The templates are available [here](https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions).
+* Please follow the [submission guidelines](https://www.sciencedirect.com/journal/future-generation-computer-systems/publish/guide-for-authors) of the journal Future Generation Computer Systems carefully. 
+* The templates are available [here](https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions).
+* Please submit your article to the *RSEAI* special issue. If it is submitted elsewhere, we will not be able to serve as its editors, and the previously published short paper may be flagged as a duplicate submission, leading to rejection.
 
 ## Previous special issues
 
